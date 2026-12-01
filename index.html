@@ -458,11 +458,13 @@ footer {
   justify-content:space-between;
 }
 
+/* WhatsApp button moved to bottom-left */
 .float-wa {
   position:fixed;
-  right:22px;
+  left:20px;
+  right:auto;
   bottom:22px;
-  z-index:30;
+  z-index:9999;
   background:#1e9e59;
   color:white;
   border-radius:30px;
@@ -515,7 +517,13 @@ footer {
   .about h2 {font-size:36px}
   .footer-grid {grid-template-columns:1fr}
   .copyright {display:block;line-height:2.2}
-  .float-wa {right:13px;bottom:13px}
+
+  /* WhatsApp position on mobile */
+  .float-wa {
+    left:13px;
+    right:auto;
+    bottom:13px;
+  }
 }
 </style>
 </head>
