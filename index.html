@@ -83,5 +83,6 @@ let activeCategory="all";
 function setFilter(category,button){activeCategory=category;document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.textContent.toLowerCase().includes(category==="all"?"all":category)));if(button&&button.classList.contains("filter")){document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));button.classList.add("active");}applyFilters();}
 function applyFilters(){const q=document.getElementById("search").value.trim().toLowerCase();let count=0;document.querySelectorAll(".product").forEach(p=>{const show=(activeCategory==="all"||p.dataset.category===activeCategory)&&p.dataset.name.includes(q);p.style.display=show?"block":"none";if(show)count++;});document.getElementById("empty").style.display=count?"none":"block";}
 </script>
+ <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
  <script src="supabase-config.js"></script>
 </body></html>
